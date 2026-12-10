@@ -1,0 +1,4 @@
+skia-python>=138.0
+numpy>=1.24.0
+Pillow>=9.4.0
+scipy>=1.11.0

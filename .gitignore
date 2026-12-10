@@ -1,0 +1,7 @@
+.pylibs/
+.venv/
+venv/
+out/
+__pycache__/
+*.pyc
+.bin/
