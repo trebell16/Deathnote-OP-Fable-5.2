@@ -17,6 +17,12 @@ Every frame of the opening is rendered programmatically on a 2D Skia canvas from
 - **Procedural effects (`dn/fx.py`):** Bloom, directional/radial motion blur, Perlin-noise clouds, film grain, rain, shattered glass, and light rays.
 - **FFmpeg compilation (`make_film.py`):** Renders raw RGB24 frames and pipes them straight into `ffmpeg` (`libx264`, YUV420p, BT.709).
 
+## Build Cost
+
+Total session cost and compute time to generate the codebase:
+
+![Total build cost ($5,051.75)](cost.png)
+
 ---
 
 ## Building from Source
@@ -76,6 +82,7 @@ python verify.py --compare deathnote_recreation.mp4
 |---|---|
 | `deathnote_recreation.mp4` | Final compiled 1080p60 output (`80.15 s`, `4809` frames) |
 | `preview.gif` | Highlight preview rendered from `deathnote_recreation.mp4` |
+| `cost.png` | Total session cost & duration summary |
 | `make_film.py` | Full-film build script (chunked or single-pass `ffmpeg` pipeline) |
 | `dn/` | Core 2D engine (`core.py`, `anim.py`, `fx.py`, `timeline.py`, `render.py`, `ffpath.py`) |
 | `shots/` | Per-shot Python drawing & animation modules (`s01_eye.py` – `s40_desk.py`) |
